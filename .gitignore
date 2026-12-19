@@ -15,3 +15,7 @@ media/
 # IDE
 .vscode/
 .idea/
+
+# Opencode 
+
+opencode.json
