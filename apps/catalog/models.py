@@ -193,6 +193,7 @@ class ProductImage(models.Model):
 
     image = models.ImageField(
         upload_to="products/",
+        null=True
     )
 
     alt_text = models.CharField(
