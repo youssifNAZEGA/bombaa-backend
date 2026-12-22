@@ -462,7 +462,7 @@ class ProductImageReadSerializer(serializers.ModelSerializer):
         model = ProductImage
         fields = [
             "id",
-            "image_url",
+            "image",
             "alt_text",
             "is_primary",
         ]
