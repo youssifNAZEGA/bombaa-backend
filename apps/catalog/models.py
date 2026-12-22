@@ -191,8 +191,8 @@ class ProductImage(models.Model):
         db_column="product_id",
     )
 
-    image_url = models.CharField(
-        max_length=500,
+    image = models.ImageField(
+        upload_to="products/",
     )
 
     alt_text = models.CharField(
@@ -214,7 +214,7 @@ class ProductImage(models.Model):
         ordering = ["-is_primary", "created_at"]
 
     def __str__(self):
-        return f"{self.product.name} - {self.image_url}"
+        return f"{self.product.name} - {self.image.url}"
 
 class Attribute(models.Model):
 

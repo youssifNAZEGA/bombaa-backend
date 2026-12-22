@@ -283,7 +283,7 @@ class ProductImageSerializer(serializers.ModelSerializer):
         fields = [
             "id",
             "product",
-            "image_url",
+            "image",
             "alt_text",
             "is_primary",
             "created_at",
@@ -293,17 +293,6 @@ class ProductImageSerializer(serializers.ModelSerializer):
             "id",
             "created_at",
         ]
-
-    def validate_image_url(self, value):
-
-        value = value.strip()
-
-        if not value:
-            raise serializers.ValidationError(
-                "L'URL de l'image est obligatoire."
-            )
-
-        return value
 
     def validate_alt_text(self, value):
 
